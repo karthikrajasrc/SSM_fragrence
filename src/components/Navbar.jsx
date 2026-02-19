@@ -2,7 +2,7 @@ import { Link, Outlet } from "react-router"
 import logo from "../assets/images/logo.svg"
 import "./Navbar.css"
 import { MenuCollapseIcon } from "hugeicons-react"
-import CancelIcon from '@mui/icons-material/cancel';
+import CancelIcon from '@mui/icons-material/Cancel';
 
 const Navbar = () => {
 
