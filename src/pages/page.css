@@ -1,0 +1,240 @@
+.hero-image {
+    background-image: url("../assets/images/heroimage.svg");
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 50px;
+}
+
+.product-header {
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 50px;
+}
+
+.shop-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.hero-para {
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.btn {
+    font-weight: bold;
+    padding: 6px;
+    border-radius: 10px;
+    font-size: 17px;
+    box-shadow: 0px 5px 30px white;
+    animation: btn 3s ease-in-out infinite;
+}
+
+.order-head {
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+@keyframes btn {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.25);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.product-btn {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
+    gap: 20px;
+}
+
+.product-btn button {
+    font-weight: bold;
+    padding: 6px;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: 0px 3px 10px white;
+}
+
+.add-product-form {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.add-product-form.active {
+    display: flex;
+}
+
+.product-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid white;
+    margin: 10px;
+    padding: 10px;
+    color: whitesmoke;
+    border-radius: 25px;
+    width: 300px;
+}
+
+.product-form input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    width: 250px;
+}
+
+.product-form textarea {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    width: 250px;
+    height: 100px;
+}
+
+.product-form button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    width: 300px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+.products-list {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.product {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    border: 1px solid white;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 25px;
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.403);
+}
+
+.footer-main {
+    height: 200px;
+    background-color: #000;
+
+}
+
+.footer-logo {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    margin-top: 50px;
+}
+
+.footer-logo img {
+    margin-top: 50px;
+    margin-left: 50px;
+}
+
+.footer-details {
+    color: white;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+.product-image {
+    width: 250px;
+    height: 200px;
+    border-radius: 25px;
+    border: 2px solid black;
+    margin-top: 10px;
+}
+
+.product-name {
+    color: rgb(255, 254, 254);
+    margin-top: 10px;
+    text-shadow: 0px 4px 6px black;
+}
+
+.product-para {
+    color: rgb(255, 254, 254);
+    font-size: 18px;
+    text-shadow: 0px 4px 6px black;
+}
+
+.product-price {
+    color: rgb(255, 254, 254);
+    font-size: 18px;
+    text-shadow: 0px 4px 6px black;
+}
+
+.product-cart-btn {
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    font-weight: bold;
+    width: 130px;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+.cart-header {
+    color: white;
+    text-align: center;
+    margin-top: 50px;
+}
+
+@media screen and (max-width: 500px) {
+
+    .hero-image {
+        background-image: url("../assets/images/mediaheroimage.svg");
+        height: 180px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+
+}
